@@ -113,8 +113,8 @@ details summary{cursor:pointer;color:var(--accent);margin-top:8px;font-size:13px
   <header class="top">
     <div>
       <h1>2026-27 시즌 유럽파 한국 선수 현황</h1>
-      <div class="sub" id="subt">2026-27 시즌 유럽 구단 소속 한국 남자 선수 <span id="ncount"></span>명 (기존 유럽파 + 여름 이적·임대) · 리그 기록은 스코어베이스 2026.11.08 기준</div>
-      <div class="notice" role="note"><b>공지</b> 이 페이지는 매주 월요일 오전에 업데이트됩니다 (기록·이적·임대·다음 경기). A매치 기간에는 이적 소식과 일정만 확인합니다. · <span id="lastupd">마지막 업데이트: 2026.11.23</span></div>
+      <div class="sub" id="subt">2026-27 시즌 유럽 구단 소속 한국 남자 선수 <span id="ncount"></span>명 (기존 유럽파 + 여름 이적·임대) · 리그 기록은 스코어베이스 2026.11.08 기준 (이강인·양현준·조규성은 11.30 ESPN·FotMob, 송민규·엄지성·김민수 골·도움은 11.30 보도 반영)</div>
+      <div class="notice" role="note"><b>공지</b> 이 페이지는 매주 월요일 오전에 업데이트됩니다 (기록·이적·임대·다음 경기). A매치 기간에는 이적 소식과 일정만 확인합니다. · <span id="lastupd">마지막 업데이트: 2026.11.30</span></div>
     </div>
     <div class="sub">작성 2026-11-14</div>
   </header>
@@ -147,8 +147,8 @@ const LANGNAME = {es:"스페인어",pt:"포르투갈어",nl:"네덜란드어",fr
 /* type: stay = 기존 유럽파(잔류), new = 유럽 첫 진출, move = 유럽 내 이적, loan = 임대 */
 const P = [
 {id:"lee-kangin", ko:"이강인", en:"Lee Kang-in", pos:"MF", born:"2001.02.19", c:"ES", league:"라리가 (1부)", club:"아틀레티코 마드리드", city:"마드리드", xy:[-3.70,40.42], from:"파리 생제르맹(프랑스)", type:"move", fee:"3,500만 유로 (보도에 따라 4,000만)", feeM:35, num:7, joined:"2026.07.25", contract:"2031.06",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"라리가",apps:11,st:null,min:698,g:2,a:1,yc:null}]},
- hl:["8.19 말라가와 개막전 교체 투입 13분 만에 결승골, 데뷔전 MOM","8.30 세비야전에서 바에나 선제골 도움","9.16 오사수나전 리그 2호골, 이적 후 첫 풀타임","9월 구단 '이달의 선수(Jugador Cinco Estrellas)' 선정","10.31 레반테전 선발 67분, 왼발 슈팅이 크로스바 강타 · 팀 리그 7연승"],
+ stats:{asof:"11.30", src:"ESPN (리그, 출전 시간 미제공)", url:"https://www.espn.com.au/football/player/matches/_/id/274197", rows:[{comp:"라리가",apps:14,st:11,min:null,g:3,a:1,yc:null}]},
+ hl:["8.19 말라가와 개막전 교체 투입 13분 만에 결승골, 데뷔전 MOM","8.30 세비야전에서 바에나 선제골 도움","9.16 오사수나전 리그 2호골, 이적 후 첫 풀타임","9월 구단 '이달의 선수(Jugador Cinco Estrellas)' 선정","10.31 레반테전 선발 67분, 왼발 슈팅이 크로스바 강타 · 팀 리그 7연승","11.28 엘체 원정 선발 70분, 전반 7분 왼발 시즌 3호골 (3-2 승) · 73일 만의 골, 팀 리그 2위"],
  arts:[
   {l:"es",o:"El Gol Digital",t:"Kang-in Lee, MVP de una noche que reordena el ataque rojiblanco",u:"https://www.elgoldigital.com/futbol/opinion/kang-in-lee-atletico-malaga-debut-liga-2026/"},
   {l:"es",o:"El Gol Digital",t:"Kang-in Lee, Jugador Cinco Estrellas del Atlético en septiembre",u:"https://www.elgoldigital.com/futbol/atletico-de-madrid/kang-in-lee-jugador-cinco-estrellas-septiembre-atletico-2026/"},
@@ -242,8 +242,8 @@ const P = [
   {l:"de",o:"t-online",t:"\"Habe davon geträumt\": FC Bayern schnappt sich Torhütertalent",u:"https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101370062/fc-bayern-schnappt-sich-torhueter-talent-habe-davon-getraeumt-.html"}
  ]},
 {id:"kim-minsu", ko:"김민수", en:"Kim Min-su", pos:"FW", born:"2006.01.19", c:"SC", league:"스코티시 프리미어십 (1부)", club:"레인저스", city:"글래스고", xy:[-4.25,55.86], from:"지로나(스페인)", type:"move", fee:"1,000만 유로 (바이아웃, 구단 역대 2위)", feeM:10, num:10, joined:"2026.08.27", contract:"2030 (+1년 옵션)",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"프리미어십",apps:10,st:null,min:725,g:0,a:0,yc:null}]},
- hl:["레인저스 154년 역사상 첫 한국인 남자 선수, 등번호 10","8.30 애버딘 원정 데뷔전 선발, BBC·감독 호평","9.02 폴커크전 골대 강타, 9.05 머더웰전 PK 실축","9.24 에콰도르전 A대표팀 데뷔"],
+ stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"프리미어십",apps:10,st:null,min:725,g:0,a:1,yc:null}]},
+ hl:["레인저스 154년 역사상 첫 한국인 남자 선수, 등번호 10","8.30 애버딘 원정 데뷔전 선발, BBC·감독 호평","9.02 폴커크전 골대 강타, 9.05 머더웰전 PK 실축","9.24 에콰도르전 A대표팀 데뷔","11월 셋째 주말 마더웰 원정 78분, 전반 8분 코너킥으로 페르난데스 선제골 도움 · 이적 후 첫 공격포인트 (2-1 승)"],
  arts:[
   {l:"en",o:"The Scotsman",t:"I watched Rangers beat Aberdeen and noted curious Raskin case…",u:"https://www.scotsman.com/sport/football/rangers/latest-rangers-news/i-watched-rangers-beat-aberdeen-and-noted-curious-raskin-case-and-in-demand-starter-who-may-get-transfer-8950608"},
   {l:"en",o:"The Scotsman",t:"Rangers 'not guilty' over transfer delay… Derek McInnes purrs over two players",u:"https://www.scotsman.com/sport/football/rangers/latest-rangers-news/rangers-not-guilty-over-transfer-delay-as-nico-raskin-update-given-and-derek-mcinnes-purrs-over-two-players-8950195"},
@@ -259,8 +259,8 @@ const P = [
   {l:"en",o:"Flashscore",t:"FC Midtjylland boost midfield options with experienced Bundesliga player",u:"https://www.flashscore.com/news/soccer-superliga-fc-midtjylland-boost-midfield-options-with-experienced-bundesliga-player/d8wvzqVP/"}
  ]},
 {id:"song-minkyu", ko:"송민규", en:"Song Min-kyu", pos:"FW", born:"1999.09.12", c:"PT", league:"프리메이라리가 (1부)", club:"CD 나시오날", city:"푼샬(마데이라)", xy:[-16.91,32.65], from:"FC서울(K리그1)", type:"new", fee:"자유계약", feeM:null, num:12, joined:"2026.08.29", contract:"2028.06",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"프리메이라리가",apps:5,st:null,min:320,g:0,a:1,yc:null}]},
- hl:["9.24 에콰도르전 약 2년 반 만에 A매치 선발","10.25 브라가전 바에사 결승골 도움, 이적 후 첫 공격포인트 (1-0 승)"],
+ stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"프리메이라리가",apps:5,st:null,min:320,g:1,a:1,yc:null}]},
+ hl:["9.24 에콰도르전 약 2년 반 만에 A매치 선발","10.25 브라가전 바에사 결승골 도움, 이적 후 첫 공격포인트 (1-0 승)","11.27 마리티무 원정 '마데이라 더비' 선발 70분, 전반 36분 아웃프런트 칩샷으로 유럽 데뷔골 (2-1 승)"],
  arts:[
   {l:"pt",o:"DNOTICIAS.PT",t:"Nacional oficializa reforço sul-coreano Minkyu Song",u:"https://www.dnoticias.pt/2026/8/29/503760-nacional-oficializa-reforco-sul-coreano-minkyu-song/"}
  ]},
@@ -308,8 +308,8 @@ const P = [
  hl:["2026년 2월 월드컵 출전 시간을 위해 급여 삭감을 감수하고 낭트에서 이적","셀틱·세인트 미렌·히버니언·낭트를 거친 유럽 4번째 리그","2026-27 2. 분데스리가 출전 기록 없음 (ESPN 기준)"],
  arts:[]},
 {id:"cho-guesung", ko:"조규성", en:"Cho Gue-sung", pos:"FW", born:"1998.01.25", c:"DK", league:"수페르리가 (1부)", club:"FC 미트윌란", city:"헤르닝", xy:[8.97,56.14], from:"전북 현대(K리그1)", type:"stay", fee:"기존 소속 (2023 입단)", feeM:null, num:10, joined:"2023.07", contract:"2028.06",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"수페르리가",apps:11,st:null,min:630,g:2,a:1,yc:null},{comp:"UEFA 콘퍼런스리그 (확인 경기)",apps:2,st:null,min:null,g:1,a:0,yc:null,cup:true}]},
- hl:["무릎 부상으로 1년 넘게 쉰 뒤 2025년 8월 복귀","9.15 브뢴뷔전(4-1) 2도움, 팁스블라데트 \"환상적인 어시스트\"","10.25 륑비전 3경기 만에 득점, 팀 리그 12경기 무패","공식전 전체 4골 1도움 (뉴스핌 보도)","UECL 신트트라위던 1차전 동점골(1-1), 2차전은 후반 교체 출전 (0-1 패)"],
+ stats:{asof:"11.30", src:"FotMob (리그)", url:"https://www.fotmob.com/players/1026781", rows:[{comp:"수페르리가",apps:14,st:8,min:751,g:3,a:1,yc:0},{comp:"UEFA 콘퍼런스리그 (확인 경기)",apps:2,st:null,min:null,g:1,a:0,yc:null,cup:true}]},
+ hl:["무릎 부상으로 1년 넘게 쉰 뒤 2025년 8월 복귀","9.15 브뢴뷔전(4-1) 2도움, 팁스블라데트 \"환상적인 어시스트\"","10.25 륑비전 3경기 만에 득점, 팀 리그 12경기 무패","공식전 전체 4골 1도움 (뉴스핌 보도)","UECL 신트트라위던 1차전 동점골(1-1), 2차전은 후반 교체 출전 (0-1 패)","11.23 브뢴뷔 원정 교체 출전 53분 동안 골 (2-0 승, FotMob 기준)"],
  arts:[
   {l: "en", o: "Flashscore", t: "Midtjylland bounce back from Conference League blow to overtake FC Copenhagen at the top", u: "https://www.flashscore.nl/news/soccer-superliga-midtjylland-bounce-back-from-conference-league-blow-to-overtake-fc-copenhagen-at-the-top/zqnA4K7T/"}
  ]},
@@ -330,8 +330,8 @@ const P = [
   {l: "tr", o: "beIN SPORTS Türkiye", t: "Corendon Alanyaspor 4 golle üst turda!", u: "https://beinsports.com.tr/haber/corendon-alanyaspor-4-golle-ust-turda"}
  ]},
 {id:"yang-hyunjun", ko:"양현준", en:"Yang Hyun-jun", pos:"FW", born:"2002.05.25", c:"SC", league:"스코티시 프리미어십 (1부)", club:"셀틱", city:"글래스고", xy:[-4.21,55.85], from:"강원FC(K리그1)", type:"stay", fee:"기존 소속 (2023 입단)", feeM:null, num:13, joined:"2023.07", contract:"2030 (2026.05 4년 재계약)",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"프리미어십",apps:5,st:null,min:377,g:2,a:0,yc:null}]},
- hl:["9.02 애버딘전(3-0) 전반 추가시간 시즌 첫 골, 풋몹 평점 8.6 · 달글리시 관전","다음 리그 경기에서도 득점해 2경기 연속골","아시안게임 와일드카드로 출전"],
+ stats:{asof:"11.30", src:"FotMob (리그)", url:"https://www.fotmob.com/players/1232560", rows:[{comp:"프리미어십",apps:8,st:7,min:563,g:2,a:1,yc:1}]},
+ hl:["9.02 애버딘전(3-0) 전반 추가시간 시즌 첫 골, 풋몹 평점 8.6 · 달글리시 관전","다음 리그 경기에서도 득점해 2경기 연속골","아시안게임 와일드카드로 출전","11.21 세인트 미렌전 70분, 크로스가 굴절돼 선제골로 연결 (4-1 승)","11.29 하츠 원정 선발, 후반 12분 두란 선제골 도움 (1-3 역전패) · 관중 인종차별 행위 주심에 알려 경기 중단"],
  arts:[
   {l:"en",o:"The Irish Times (PA)",t:"Camilo Durán nets as Celtic maintain perfect start with win over Aberdeen",u:"https://www.irishtimes.com/sport/soccer/2026/09/02/camilo-duran-nets-as-celtic-maintain-perfect-start-with-win-over-aberdeen/"},
   {l:"en",o:"Sky Sports",t:"Celtic 3-0 Aberdeen: report",u:"https://www.skysports.com/football/celtic-vs-aberdeen/report/558357"},
@@ -363,8 +363,8 @@ const P = [
  stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"챔피언십",apps:7,st:null,min:365,g:0,a:0,yc:null},{comp:"EFL컵 (확인 경기)",apps:1,st:null,min:24,g:0,a:1,yc:null,cup:true}]},
  hl:["여름 이적설에도 스토크 잔류","8.08 EFL컵 올덤전 교체 24분 도움 (2-0 승)"], arts:[]},
 {id:"eom-jisung", ko:"엄지성", en:"Eom Ji-sung", pos:"FW", born:"2002.05.09", c:"ENG", league:"챔피언십 (2부)", club:"스완지 시티", city:"스완지", xy:[-3.94,51.62], from:"광주FC(K리그1)", type:"stay", fee:"기존 소속 (2024.07 입단)", feeM:null, num:null, joined:"2024.07", contract:"–",
- stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"챔피언십",apps:11,st:null,min:494,g:2,a:3,yc:null},{comp:"EFL컵",apps:1,st:null,min:null,g:0,a:0,yc:null,cup:true}]},
- hl:["8.29 더비 카운티 원정 1골 1도움(3-0)","9.01 왓퍼드전 8분 선제골 + 도움, 경기 MVP (2-0)","아시안게임 결승 결승골, 금메달","11.01 블랙번전(4-0) 시즌 3호 도움, 웨일스 온라인 평점 8"],
+ stats:{asof:"11.08", src:"스코어베이스 (리그)", url:"https://scorebase.kr/", rows:[{comp:"챔피언십",apps:11,st:null,min:494,g:2,a:4,yc:null},{comp:"EFL컵",apps:1,st:null,min:null,g:0,a:0,yc:null,cup:true}]},
+ hl:["8.29 더비 카운티 원정 1골 1도움(3-0)","9.01 왓퍼드전 8분 선제골 + 도움, 경기 MVP (2-0)","아시안게임 결승 결승골, 금메달","11.01 블랙번전(4-0) 시즌 3호 도움, 웨일스 온라인 평점 8","11.21 웨스트브롬전 전반 추가시간 저스트 동점골 도움, 시즌 4호 도움 (세계일보)","11.29 카디프와 사우스웨일스 더비 전반 14분 교체 투입·76분 (3-0 승), 팀 4경기 무승 탈출"],
  arts:[]},
 {id:"kim-jisoo", ko:"김지수", en:"Kim Ji-soo", pos:"DF", born:"2004.12.24", c:"ENG", league:"프리미어리그 (1부)", club:"브렌트퍼드", city:"런던", xy:[-0.31,51.49], from:"성남FC(K리그2)", type:"stay", fee:"기존 소속 (2023 입단)", feeM:null, num:null, joined:"2023.06", contract:"–",
  stats:{asof:"11.08", src:"스코어베이스 (리그, 출전 없음)", url:"https://scorebase.kr/", rows:[]},
@@ -384,27 +384,27 @@ const P = [
 ];
 
 /* 다음 경기: 주간 자동 업데이트가 채움. t는 한국 시간(ISO), ha는 홈/원정 */
-const NEXT = {"asof": "2026.11.23", "list": {"hwang-inbeom": {"t": "2026-11-25T05:00:00+09:00", "opp": "페예노르트", "comp": "UEFA 챔피언스리그", "ha": "원정"}, "eom-jisung": {"t": "2026-11-25T04:45:00+09:00", "opp": "미들즈브러", "comp": "챔피언십", "ha": "원정"}, "kim-minsu": {"t": "2026-11-25T05:00:00+09:00", "opp": "애버딘", "comp": "스코티시 프리미어십", "ha": "홈"}, "kim-minjae": {"t": "2026-11-26T05:00:00+09:00", "opp": "릴 OSC", "comp": "UEFA 챔피언스리그", "ha": "원정"}, "lee-kangin": {"t": "2026-11-26T05:00:00+09:00", "opp": "바이킹 FK", "comp": "UEFA 챔피언스리그", "ha": "홈"}, "lee-hanbeom": {"t": "2026-11-26T05:00:00+09:00", "opp": "리버풀", "comp": "UEFA 챔피언스리그", "ha": "홈"}, "bae-junho": {"t": "2026-11-26T05:00:00+09:00", "opp": "밀월", "comp": "챔피언십", "ha": "홈"}, "paik-seungho": {"t": "2026-11-26T04:45:00+09:00", "opp": "번리", "comp": "챔피언십", "ha": "원정"}, "oh-hyeongyu": {"t": "2026-11-27T02:45:00+09:00", "opp": "하포엘 베에르셰바", "comp": "UEFA 유로파리그", "ha": "홈"}, "cho-guesung": {"t": "2026-11-27T02:45:00+09:00", "opp": "파포스", "comp": "UEFA 콘퍼런스리그", "ha": "원정"}, "hong-hyunseok": {"t": "2026-11-27T02:45:00+09:00", "opp": "파포스", "comp": "UEFA 콘퍼런스리그", "ha": "원정"}, "kim-yegeon": {"t": "2026-11-27T05:00:00+09:00", "opp": "KAA 헨트", "comp": "UEFA 콘퍼런스리그", "ha": "원정"}, "yang-hyunjun": {"t": "2026-11-27T05:00:00+09:00", "opp": "토렌세", "comp": "UEFA 유로파리그", "ha": "원정"}, "lee-hojae": {"t": "2026-11-28T02:30:00+09:00", "opp": "VfL 보훔", "comp": "2. 분데스리가", "ha": "원정"}, "kwon-hyeokkyu": {"t": "2026-11-28T21:00:00+09:00", "opp": "헤르타 BSC", "comp": "2. 분데스리가", "ha": "원정"}, "hwang-heechan": {"t": "2026-11-28T23:30:00+09:00", "opp": "SC 파더보른 07", "comp": "분데스리가", "ha": "원정"}, "jeong-wooyeong": {"t": "2026-11-28T23:30:00+09:00", "opp": "1. FSV 마인츠 05", "comp": "분데스리가", "ha": "원정"}, "lee-jaesung": {"t": "2026-11-28T23:30:00+09:00", "opp": "1. FC 우니온 베를린", "comp": "분데스리가", "ha": "홈"}, "yoon-doyoung": {"t": "2026-11-29T21:30:00+09:00", "opp": "에네르기 코트부스", "comp": "2. 분데스리가", "ha": "홈"}, "lee-chunghyun": {"t": "2026-11-29T21:30:00+09:00", "opp": "에네르기 코트부스", "comp": "2. 분데스리가", "ha": "홈"}}};
+const NEXT = {"asof": "2026.11.30", "list": {"oh-hyeongyu": {"t": "2026-12-01T03:00:00+09:00", "opp": "갈라타사라이", "comp": "쉬페르리그", "ha": "홈"}, "kim-minjae": {"t": "2026-12-02T04:45:00+09:00", "opp": "헤르타 BSC", "comp": "DFB 포칼 16강", "ha": "홈"}, "castrop": {"t": "2026-12-02T04:45:00+09:00", "opp": "SV 다름슈타트 98", "comp": "DFB 포칼 16강", "ha": "홈"}, "lee-hojae": {"t": "2026-12-02T04:45:00+09:00", "opp": "보루시아 묀헨글라트바흐", "comp": "DFB 포칼 16강", "ha": "원정"}, "seol-youngwoo": {"t": "2026-12-03T04:45:00+09:00", "opp": "VfL 보훔", "comp": "DFB 포칼 16강", "ha": "원정"}, "lee-kangin": {"t": "2026-12-03T04:30:00+09:00", "opp": "FC 바르셀로나", "comp": "라리가", "ha": "원정"}, "yang-hyunjun": {"t": "2026-12-03T04:45:00+09:00", "opp": "던디 FC", "comp": "스코티시 프리미어십", "ha": "원정"}, "kim-minsu": {"t": "2026-12-03T04:45:00+09:00", "opp": "던디 유나이티드", "comp": "스코티시 프리미어십", "ha": "홈"}, "kwon-hyeokkyu": {"t": "2026-12-05T21:00:00+09:00", "opp": "홀슈타인 킬", "comp": "2. 분데스리가", "ha": "홈"}, "eom-jisung": {"t": "2026-12-05T21:30:00+09:00", "opp": "브리스톨 시티", "comp": "챔피언십", "ha": "원정"}, "lee-jaesung": {"t": "2026-12-05T23:30:00+09:00", "opp": "RB 라이프치히", "comp": "분데스리가", "ha": "원정"}, "jeong-wooyeong": {"t": "2026-12-05T23:30:00+09:00", "opp": "함부르크 SV", "comp": "분데스리가", "ha": "홈"}, "bae-junho": {"t": "2026-12-06T00:00:00+09:00", "opp": "QPR", "comp": "챔피언십", "ha": "홈"}, "paik-seungho": {"t": "2026-12-06T00:00:00+09:00", "opp": "찰턴 애슬레틱", "comp": "챔피언십", "ha": "원정"}, "song-minkyu": {"t": "2026-12-06T00:30:00+09:00", "opp": "벤피카", "comp": "프리메이라리가", "ha": "홈"}, "hwang-inbeom": {"t": "2026-12-06T03:00:00+09:00", "opp": "산타 클라라", "comp": "프리메이라리가", "ha": "원정"}, "lee-hyunju": {"t": "2026-12-06T05:30:00+09:00", "opp": "SC 브라가", "comp": "프리메이라리가", "ha": "원정"}, "park-sihoo": {"t": "2026-12-06T05:30:00+09:00", "opp": "SC 브라가", "comp": "프리메이라리가", "ha": "원정"}, "yoon-doyoung": {"t": "2026-12-06T21:30:00+09:00", "opp": "VfL 볼프스부르크", "comp": "2. 분데스리가", "ha": "원정"}, "lee-chunghyun": {"t": "2026-12-06T21:30:00+09:00", "opp": "VfL 볼프스부르크", "comp": "2. 분데스리가", "ha": "원정"}, "hwang-heechan": {"t": "2026-12-06T23:30:00+09:00", "opp": "보루시아 도르트문트", "comp": "분데스리가", "ha": "홈"}}};
 /* 노리치 시티: 주간 자동 업데이트가 함께 갱신 */
 const FOLLOW = {id:"norwich", ko:"노리치 시티", en:"Norwich City", nick:"카나리스", league:"EFL 챔피언십 (2부)", c:"ENG", city:"노리치", xy:[1.31,52.62], stadium:"캐로 로드 (Carrow Road)",
- asof:"2026.11.21", table:{pos:"11위", posNote:"16경기 기준 (ESPN)", p:16, w:8, d:0, l:8, gf:34, ga:25, pts:24},
+ asof:"2026.11.28", table:{pos:"12위", posNote:"18경기 기준 (ESPN)", p:18, w:8, d:2, l:8, gf:36, ga:27, pts:26},
  res:[
+  {d:"11.28", opp:"프레스턴 노스엔드", ha:"원정", sc:"1-1", r:"D", comp:"챔피언십"},
+  {d:"11.24", opp:"QPR", ha:"홈", sc:"1-1", r:"D", comp:"챔피언십"},
   {d:"11.21", opp:"카디프 시티", ha:"홈", sc:"2-1", r:"W", comp:"챔피언십"},
   {d:"11.07", opp:"브리스톨 시티", ha:"원정", sc:"5-0", r:"W", comp:"챔피언십"},
   {d:"11.03", opp:"더비 카운티", ha:"원정", sc:"4-0", r:"W", comp:"챔피언십"},
   {d:"10.31", opp:"왓퍼드", ha:"홈", sc:"3-2", r:"W", comp:"챔피언십"},
   {d:"10.24", opp:"찰턴 애슬레틱", ha:"원정", sc:"3-1", r:"W", comp:"챔피언십"},
-  {d:"10.17", opp:"포츠머스", ha:"홈", sc:"0-1", r:"L", comp:"챔피언십"},
-  {d:"10.14", opp:"사우샘프턴", ha:"홈", sc:"0-1", r:"L", comp:"챔피언십"},
-  {d:"10.10", opp:"스완지 시티", ha:"원정", sc:"1-2", r:"L", comp:"챔피언십"}
+  {d:"10.17", opp:"포츠머스", ha:"홈", sc:"0-1", r:"L", comp:"챔피언십"}
  ],
  next:[
-  {t:"2026-11-25T04:45:00+09:00", opp:"QPR", ha:"홈", comp:"챔피언십"},
-  {t:"2026-11-28T21:30:00+09:00", opp:"프레스턴 노스엔드", ha:"원정", comp:"챔피언십"},
   {t:"2026-12-06T00:00:00+09:00", opp:"렉섬", ha:"홈", comp:"챔피언십"},
-  {t:"2026-12-09T04:45:00+09:00", opp:"블랙번 로버스", ha:"원정", comp:"챔피언십"}
+  {t:"2026-12-09T04:45:00+09:00", opp:"블랙번 로버스", ha:"원정", comp:"챔피언십"},
+  {t:"2026-12-13T23:00:00+09:00", opp:"링컨 시티", ha:"원정", comp:"챔피언십"},
+  {t:"2026-12-20T00:00:00+09:00", opp:"울버햄프턴 원더러스", ha:"홈", comp:"챔피언십"}
  ],
- hl:["11.21 카디프전 2-1 승, 리그 5연승 (ESPN 기준)","11.07 브리스톨 시티 원정 5-0 대승","11.03 더비 원정 4-0 승 (무사바·마고마·용와·마카마 득점)","10월 초 리그 3연패 뒤 10.24 찰턴전부터 반등","카라바오컵 32강에서 맨체스터 시티에 0-5 패배로 탈락"],
+ hl:["11.28 프레스턴 원정 1-1 무 · 리그 12위 (ESPN 기준)","11.24 QPR 홈 1-1 무, 리그 5연승 마감","11.21 카디프전 2-1 승, 리그 5연승 (ESPN 기준)","11.07 브리스톨 시티 원정 5-0 대승","11.03 더비 원정 4-0 승 (무사바·마고마·용와·마카마 득점)","카라바오컵 32강에서 맨체스터 시티에 0-5 패배로 탈락"],
  arts:[
   {l:"en", o:"Football Web Pages", t:"Derby County 0-4 Norwich City (match report)", u:"https://www.footballwebpages.co.uk/match/2026-2027/championship/derby-county/norwich-city/568032"},
   {l:"en", o:"Sports Mole", t:"Preview: Norwich City vs Cardiff City - prediction, team news, lineups", u:"https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-cardiff-prediction-team-news-lineups_609379.html"}
